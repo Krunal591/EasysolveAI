@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EasySolve AI",
+  "description": "A modern AI platform that converts any problem into simple step-by-step solutions, documents, and guides in multiple languages.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
